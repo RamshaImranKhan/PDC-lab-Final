@@ -1,0 +1,74 @@
+{
+    "info": {
+        "_postman_id": "dist-chat-lab-exam",
+        "name": "Distributed Chat System (Lab Exam)",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Translate Text",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n    \"text\": \"Hello world, this is a test.\",\n    \"targetLang\": \"fr\"\n}"
+                },
+                "url": {
+                    "raw": "http://localhost:3000/api/translate",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "api",
+                        "translate"
+                    ]
+                }
+            },
+            "response": []
+        },
+        {
+            "name": "Process Audio",
+            "request": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                    "mode": "formdata",
+                    "formdata": [
+                        {
+                            "key": "targetLang",
+                            "value": "es",
+                            "type": "text"
+                        },
+                        {
+                            "key": "audio",
+                            "type": "file",
+                            "src": []
+                        }
+                    ]
+                },
+                "url": {
+                    "raw": "http://localhost:3000/api/audio",
+                    "protocol": "http",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "3000",
+                    "path": [
+                        "api",
+                        "audio"
+                    ]
+                }
+            },
+            "response": []
+        }
+    ]
+}
